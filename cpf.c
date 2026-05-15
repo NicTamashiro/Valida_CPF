@@ -84,9 +84,9 @@ void exibe_resultado(int resultado, const char*digitos){
     formata_cpf(digitos, cpf_formatado);
 
     printf("\n");
-    printf("===================================================================\n");
+    printf("================================================================\n");
     printf("  CPF informado : %s\n", cpf_formatado);
-    printf("-------------------------------------------------------------------\n");
+    printf("----------------------------------------------------------------\n");
 
     switch (resultado) {
         case 0:
@@ -120,7 +120,7 @@ void exibe_resultado(int resultado, const char*digitos){
             break;
     }
 
-    printf("===================================================================\n\n");
+    printf("================================================================\n\n");
 }
 
 int main(){
